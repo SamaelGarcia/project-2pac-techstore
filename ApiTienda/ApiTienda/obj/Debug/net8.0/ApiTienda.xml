@@ -1,0 +1,306 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ApiTienda</name>
+    </assembly>
+    <members>
+        <member name="T:ApiTienda.Constants.CodigosDeEstadoHttp">
+            <summary>
+            Define constantes para códigos de estado HTTP comunes.
+            </summary>
+        </member>
+        <member name="T:ApiTienda.Controllers.AuthController">
+            <summary>
+            Controlador para la autenticación de usuarios.
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.AuthController.Login(ApiTienda.Dtos.Security.Auth.LoginDto)">
+            <summary>
+            Inicia sesión de un usuario y devuelve un token JWT.
+            </summary>
+            <param name="dto">Objeto de transferencia de datos de inicio de sesión.</param>
+            <returns>Respuesta con el token JWT si la autenticación es exitosa.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.AuthController.Register(ApiTienda.Dtos.Security.Users.UserCreateDto)">
+            <summary>
+            Registra un nuevo cliente (público)
+            </summary>
+            <param name="dto">Datos del cliente a registrar</param>
+            <returns>Respuesta de éxito o error</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.CategoriesController.GetProductCategories">
+            <summary>
+            Obtiene todas las categorías de productos (público)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.CategoriesController.GetServiceCategories">
+            <summary>
+            Obtiene todas las categorías de servicios (público)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.CategoriesController.GetAllCategories">
+            <summary>
+            Obtiene todas las categorías (productos y servicios)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.CategoriesController.GetCategory(System.Int32)">
+            <summary>
+            Obtiene una categoría por ID
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.CategoriesController.CreateCategory(ApiTienda.Dtos.Categories.CategoryCreateDto)">
+            <summary>
+            Crea una nueva categoría
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.CategoriesController.UpdateCategory(System.Int32,ApiTienda.Dtos.Categories.CategoryEditDto)">
+            <summary>
+            Actualiza una categoría existente
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.CategoriesController.DeleteCategory(System.Int32)">
+            <summary>
+            Elimina una categoría
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.FileController.UploadProductImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Sube una imagen para un producto específico
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.FileController.DeleteProductImage(System.String)">
+            <summary>
+            Elimina la imagen de un producto
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.OrdersController.GetMyOrders">
+            <summary>
+            Obtiene mis órdenes (para clientes, vendedores y técnicos)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.OrdersController.GetAllOrders">
+            <summary>
+            Obtiene todas las órdenes (solo para administradores)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.OrdersController.GetOrder(System.Int32)">
+            <summary>
+            Obtiene una orden por ID
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.OrdersController.CreateOrder(ApiTienda.Dtos.Orders.OrderCreateDto)">
+            <summary>
+            Crea una nueva orden
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.OrdersController.UpdateOrder(System.Int32,ApiTienda.Dtos.Orders.OrderEditDto)">
+            <summary>
+            Actualiza una orden existente (solo administradores)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.OrdersController.UpdateOrderStatus(System.Int32,ApiTienda.Dtos.Orders.OrderStatusUpdateDto)">
+            <summary>
+            Actualiza solo el estado de una orden (para vendedores y técnicos)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.OrdersController.DeleteOrder(System.Int32)">
+            <summary>
+            Elimina una orden
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.GetProductCatalog">
+            <summary>
+            Obtiene el catálogo de productos (público - para clientes)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.GetMyProducts">
+            <summary>
+            Obtiene mis productos (para vendedores)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.GetAllProducts">
+            <summary>
+            Obtiene todos los productos (para administradores, vendedores y clientes autenticados)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.GetProduct(System.Int32)">
+            <summary>
+            Obtiene un producto por ID (público)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.CreateProduct(ApiTienda.Dtos.Products.ProductCreateDto)">
+            <summary>
+            Crea un nuevo producto
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.CreateProductWithImage(System.String,System.String,System.Decimal,System.Int32,System.Int32,System.String,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Crea un nuevo producto con imagen
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.UpdateProduct(System.Int32,ApiTienda.Dtos.Products.ProductEditDto)">
+            <summary>
+            Actualiza un producto existente
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.UpdateProductWithImage(System.Int32,System.String,System.String,System.Decimal,System.Int32,System.Int32,System.String,Microsoft.AspNetCore.Http.IFormFile,System.String)">
+            <summary>
+            Actualiza un producto existente con imagen
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ProductsController.DeleteProduct(System.Int32)">
+            <summary>
+            Elimina un producto
+            </summary>
+        </member>
+        <member name="T:ApiTienda.Controllers.RolesController">
+            <summary>
+            Controlador para la gestión de roles.
+            Requiere autenticación con token Bearer.
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.RolesController.GetList(System.String,System.Int32,System.Int32)">
+            <summary>
+            Obtiene una lista paginada de roles.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="searchTerm">Término de búsqueda (opcional).</param>
+            <param name="page">Número de página (por defecto 1).</param>
+            <param name="pageSize">Tamaño de página (por defecto 0, sin paginación).</param>
+            <returns>Lista paginada de roles.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.RolesController.GetOneById(System.String)">
+            <summary>
+            Obtiene un rol por su ID.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="id">ID del rol.</param>
+            <returns>Detalles del rol.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.RolesController.Edit(System.String,ApiTienda.Dtos.Security.Roles.RoleEditDto)">
+            <summary>
+            Edita un rol existente.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="id">ID del rol a editar.</param>
+            <param name="dto">Objeto de transferencia de datos para editar rol.</param>
+            <returns>Mensaje de éxito o error.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.RolesController.Delete(System.String)">
+            <summary>
+            Elimina un rol.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="id">ID del rol a eliminar.</param>
+            <returns>Mensaje de éxito o error.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.ServicesController.GetRepairServices">
+            <summary>
+            Obtiene los servicios de reparación (público - para clientes)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ServicesController.GetMyServices">
+            <summary>
+            Obtiene mis servicios (para técnicos)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ServicesController.GetAllServices">
+            <summary>
+            Obtiene todos los servicios (para administradores, técnicos y clientes autenticados)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ServicesController.GetService(System.Int32)">
+            <summary>
+            Obtiene un servicio por ID (público)
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ServicesController.CreateService(ApiTienda.Dtos.Services.ServiceCreateDto)">
+            <summary>
+            Crea un nuevo servicio
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ServicesController.UpdateService(System.Int32,ApiTienda.Dtos.Services.ServiceEditDto)">
+            <summary>
+            Actualiza un servicio existente
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.ServicesController.DeleteService(System.Int32)">
+            <summary>
+            Elimina un servicio
+            </summary>
+        </member>
+        <member name="T:ApiTienda.Controllers.UsersController">
+            <summary>
+            Controlador para la gestión de usuarios.
+            Requiere autenticación con token Bearer.
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.UsersController.GetList(System.String,System.Int32,System.Int32)">
+            <summary>
+            Obtiene una lista paginada de usuarios.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="searchTerm">Término de búsqueda (opcional).</param>
+            <param name="page">Número de página (por defecto 1).</param>
+            <param name="pageSize">Tamaño de página (por defecto 0, sin paginación).</param>
+            <returns>Lista paginada de usuarios.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.UsersController.GetOneById(System.String)">
+            <summary>
+            Obtiene un usuario por su ID.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="id">ID del usuario.</param>
+            <returns>Detalles del usuario.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.UsersController.Edit(System.String,ApiTienda.Dtos.Security.Users.UserEditDto)">
+            <summary>
+            Edita un usuario existente.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="id">ID del usuario a editar.</param>
+            <param name="dto">Objeto de transferencia de datos para editar usuario.</param>
+            <returns>Mensaje de éxito o error.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.UsersController.Delete(System.String)">
+            <summary>
+            Elimina un usuario.
+            Requiere el rol de ADMINISTRADOR.
+            </summary>
+            <param name="id">ID del usuario a eliminar.</param>
+            <returns>Mensaje de éxito o error.</returns>
+        </member>
+        <member name="M:ApiTienda.Controllers.UsersController.GetSellers">
+            <summary>
+            Obtiene todos los vendedores
+            </summary>
+        </member>
+        <member name="M:ApiTienda.Controllers.UsersController.GetTechnicians">
+            <summary>
+            Obtiene todos los técnicos
+            </summary>
+        </member>
+        <member name="T:ApiTienda.Database.Entities.Common.EntidadBase">
+            <summary>
+            Clase base para entidades de base de datos con campos de auditoría.
+            </summary>
+        </member>
+        <member name="T:ApiTienda.Filters.ValidarEstadoDeModeloAtributo">
+            <summary>
+            Filtro de acción para validar el estado del modelo.
+            </summary>
+        </member>
+        <member name="T:ApiTienda.Migrations.AddImageUrlToProducts">
+            <inheritdoc />
+        </member>
+        <member name="M:ApiTienda.Migrations.AddImageUrlToProducts.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ApiTienda.Migrations.AddImageUrlToProducts.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ApiTienda.Migrations.AddImageUrlToProducts.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

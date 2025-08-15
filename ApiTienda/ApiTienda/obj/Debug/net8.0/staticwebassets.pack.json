@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\DIEGO\\Downloads\\TechStore\\ApiTienda\\wwwroot\\images\\products\\1-20250729153307.png",
+      "PackagePath": "staticwebassets\\images\\products\\1-20250729153307.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ApiTienda.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ApiTienda.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ApiTienda.props",
+      "PackagePath": "build\\ApiTienda.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ApiTienda.props",
+      "PackagePath": "buildMultiTargeting\\ApiTienda.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ApiTienda.props",
+      "PackagePath": "buildTransitive\\ApiTienda.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

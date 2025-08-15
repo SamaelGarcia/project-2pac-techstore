@@ -1,0 +1,36 @@
+frontend/node_modules/
+node_modules/
+
+frontend/dist/
+frontend/build/
+
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+backend/bin/
+backend/obj/
+
+## Archivos de usuario de Visual Studio
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Archivos de configuración local
+backend/appsettings.Development.json
+
+*.log
+*.tlog
+*.tmp
+*.temp
+
+g.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+coverage/
+frontend/coverage/
+TestResults/
